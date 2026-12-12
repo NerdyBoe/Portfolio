@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Alex.Dev</title>
+  <meta name="description" content="Selected work: web apps, mobile apps, design systems and open source projects.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">Alex.Dev</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="topbar__cta">
+        <a class="btn btn--solid btn--sm" href="contact.html">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <div class="section-head">
+        <h1>Featured Projects</h1>
+        <p>Explore a selection of my recent work, ranging from web applications to design systems. Filter by category to find specific types of projects.</p>
+      </div>
+
+      <!-- filter chips -->
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip is-active" type="button" data-filter="all">All</button>
+        <button class="chip" type="button" data-filter="web">Web Apps</button>
+        <button class="chip" type="button" data-filter="mobile">Mobile</button>
+        <button class="chip" type="button" data-filter="design">Design Systems</button>
+        <button class="chip" type="button" data-filter="oss">Open Source</button>
+      </div>
+
+      <!-- 6 project cards. Each image box is 16:10 (about 350 x 220 px). -->
+      <div class="card-grid">
+
+        <article class="card" data-category="web">
+          <!-- IMAGE 2 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>E-Commerce Dashboard</h3>
+            <p>A comprehensive analytics dashboard for online retailers with real-time sales tracking.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Tailwind</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=ecommerce">Project Details</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <!-- IMAGE 3 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>Task Management App</h3>
+            <p>A minimalist kanban board application designed to boost productivity for remote teams.</p>
+            <div class="tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=tasks">Project Details</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <!-- IMAGE 4 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>AI Writing Assistant</h3>
+            <p>An intelligent text generation tool that helps copywriters brainstorm ideas and polish content.</p>
+            <div class="tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">OpenAI API</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=writing">Project Details</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <!-- IMAGE 5 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>Crypto Portfolio Tracker</h3>
+            <p>Track digital assets, monitor market trends, and calculate portfolio performance in real time.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">CoinGecko API</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=crypto">Project Details</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="design">
+          <!-- IMAGE 6 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>Recipe Discovery Platform</h3>
+            <p>A social recipe sharing site featuring ingredient search, nutritional info, and meal planning.</p>
+            <div class="tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=recipe">Project Details</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="design oss">
+          <!-- IMAGE 7 — project card, 16:10 (350 × 220 px) -->
+          <div class="img-slot img-slot--16x10">Add image 16:10</div>
+          <div class="card__body">
+            <h3>Minimalist Design System</h3>
+            <p>An open-source UI component library built for accessibility and extreme simplicity.</p>
+            <div class="tags">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">Storybook</span>
+            </div>
+            <a class="btn btn--outline btn--block btn--sm" href="project.html?id=design">Project Details</a>
+          </div>
+        </article>
+
+      </div>
+
+      <nav class="pagination" aria-label="Pages">
+        <button type="button" disabled>Prev</button>
+        <span class="is-current" aria-current="page">1</span>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button type="button">Next</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__links">
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+      </div>
+      <p>© 2025 Alex Rivera. Built with care.</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

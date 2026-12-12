@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Dashboard — Alex.Dev</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">Alex.Dev</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="topbar__cta">
+        <a class="btn btn--solid btn--sm" href="contact.html">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="browser">
+        <div class="browser__bar">
+          <span class="browser__dots"><span></span><span></span><span></span></span>
+          <span>Project_Details.exe</span>
+          <a class="btn btn--outline btn--sm" href="projects.html">Back to Projects</a>
+        </div>
+
+        <div class="browser__body">
+
+          <!-- LEFT COLUMN -->
+          <div>
+            <!-- IMAGE 8 — project screenshot, 4:3 (340 × 255 px) -->
+            <div class="img-slot img-slot--4x3" id="project-image">Add image 4:3</div>
+
+            <div class="link-box">
+              <h4>Project Links</h4>
+              <div class="link-box__row">
+                <a class="btn btn--solid btn--sm" href="#" id="live-demo">Live Demo</a>
+                <a class="btn btn--outline btn--sm" href="#" id="source-code">Source Code</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="detail">
+            <h1 id="project-title">E-Commerce Dashboard <span class="tag" id="project-type">Web App</span></h1>
+
+            <p id="project-desc">A comprehensive analytics and inventory management dashboard built for online retailers. Features real-time sales tracking, customer segmentation, automated inventory alerts, and a modular reporting system with dark/light mode support.</p>
+
+            <h4>Tech Stack</h4>
+            <div class="tags" id="project-stack">
+              <span class="tag">React</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Shopify</span>
+            </div>
+
+            <h4>Key Features</h4>
+            <ul class="feature-list" id="project-features">
+              <li>Real-time data visualization charts</li>
+              <li>Role-based access control (RBAC)</li>
+              <li>Exportable CSV &amp; PDF reports</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__links">
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+      </div>
+      <p>© 2025 Alex Rivera. Built with care.</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
